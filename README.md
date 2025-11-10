@@ -1,0 +1,1 @@
+.NET backend that uses a simple minting policy to mint tokens as Proof of Work for Project Hours time tracking.
